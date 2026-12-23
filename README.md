@@ -1,90 +1,81 @@
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=400&size=24&pause=1200&color=E5E7EB&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+Apple+Ecosystem;Swift+%7C+SwiftUI+%7C+iOS+%7C+macOS;Designing+Native+Apple+Experiences" />
-</p>
+# Henrique Oliveira
 
-<br/>
+### Software Engineer · Apple Ecosystem · Founder of Aurexon
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Swift-000000?style=flat-square&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SwiftUI-000000?style=flat-square&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white"/>
-  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Xcode-000000?style=flat-square&logo=xcode&logoColor=white"/>
-</p>
+**Swift · SwiftUI · iOS · macOS**
 
----
+Designing native Apple experiences with clean architecture,
+performance discipline and product thinking.
 
-## 🍎 Software Engineer — Apple Ecosystem
+[![GitHub](https://img.shields.io/badge/GitHub-euhenriquedev-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/euhenriquedev)
+[![Instagram](https://img.shields.io/badge/Instagram-henriquedeolliveira-000000?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/henriquedeolliveira)
+[![Aurexon](https://img.shields.io/badge/Aurexon-Automation%20%26%20AI-000000?style=flat-square)](https://github.com/euhenriquedev/aurexon)
 
-Engenheiro de software especializado no **ecossistema Apple**, com foco em desenvolvimento nativo, arquitetura sólida e alto padrão de qualidade.
-
-Trabalho com **Swift** e **SwiftUI**, desenvolvendo soluções para **iOS, macOS e Apple Silicon**, priorizando performance, legibilidade de código e experiência consistente entre plataformas.
+</div>
 
 ---
 
-## 🧩 Technical Expertise
+## About
 
-- **Languages:** Swift  
-- **Frameworks:** SwiftUI, UIKit  
-- **Platforms:** iOS • macOS • watchOS  
-- **Architecture:** MVVM • Clean Architecture  
-- **Concurrency:** async/await • GCD  
-- **Persistence:** CoreData • UserDefaults  
-- **Tooling:** Xcode • Instruments • Git  
+Software engineer specialized in the **Apple ecosystem**, building native
+applications for **iOS, macOS and Apple Silicon** with Swift and SwiftUI.
 
----
+My work sits at the intersection of engineering and product: solid
+architecture, measurable performance and interfaces that feel inevitable —
+simple on the surface because the decisions underneath were made well.
 
-## 🧠 Engineering Focus
-
-- Native Apple-first development  
-- Scalable and maintainable architectures  
-- Performance optimization on Apple Silicon  
-- Clean, testable and expressive code  
-- Attention to UX, animations and system behavior
+Founder of **[Aurexon](https://github.com/euhenriquedev/aurexon)**, where I
+design software, intelligent automation and applied AI systems focused on
+operational efficiency, cost reduction and real-world impact.
 
 ---
 
-## 📂 Selected Work
+## Engineering Focus
 
-This profile includes:
-- Native Apple applications  
-- SwiftUI experiments and components  
-- Architectural studies and proofs of concept  
-- Productivity-focused tools
+| Area | Focus |
+| --- | --- |
+| **Architecture** | MVVM · Clean Architecture · modular, testable design |
+| **Concurrency** | async/await · structured concurrency · GCD |
+| **Performance** | Profiling with Instruments · Apple Silicon optimization |
+| **Persistence** | Core Data · SwiftData · UserDefaults |
+| **Experience** | Native UX · animation · system behavior |
+| **Automation & AI** | Applied AI · workflow automation · operational leverage |
 
----
-
-## 📊 Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=graywhite&hide_border=true&icon_color=000000&title_color=000000"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=SEU_USUARIO&theme=graywhite&hide_border=true"/>
-</p>
+**Languages & platforms:** Swift · SwiftUI · UIKit · iOS · macOS · watchOS
+**Tooling:** Xcode · Instruments · Git · GitHub
 
 ---
 
-## 🐍 Contributions
+## Selected Work
 
-![Snake animation](https://github.com/SEU_USUARIO/SEU_USUARIO/blob/output/github-contribution-grid-snake.svg)
-
----
-
-## 🎯 Philosophy
-
-> “Simplicity is not the absence of complexity.  
-> It’s the result of well-made decisions.”
+### [Aurexon](https://github.com/euhenriquedev/aurexon)
+Engineering-focused technology company building high-performance software,
+intelligent automation and applied AI solutions that reduce costs and
+increase operational efficiency.
 
 ---
 
-## 📫 Contact
+## Principles
 
-- GitHub: **euhenriquedev**
-- instagram: *(henriquedeolliveira)*
+- **Simplicity is earned.** It is the result of well-made decisions, not the
+  absence of complexity.
+- **Performance is a feature.** Measured, profiled and defended — never assumed.
+- **Architecture serves the product.** Structure exists to make change cheap
+  and quality repeatable.
+- **Ship, measure, refine.** Decisions are validated against real behavior.
 
 ---
 
-© Software Engineer • Apple Ecosystem
+## Contact
+
+- GitHub — [@euhenriquedev](https://github.com/euhenriquedev)
+- Instagram — [@henriquedeolliveira](https://instagram.com/henriquedeolliveira)
+- Location — Alhandra, Paraíba, Brazil
+
+<div align="center">
+
+*Software Engineer · Apple Ecosystem · Aurexon*
+
+</div>
